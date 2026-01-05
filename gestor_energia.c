@@ -8,7 +8,6 @@
 #include <fcntl.h>
 #include <errno.h>
 #include <string.h>
-#include <signal.h>
 
 #define PIPE_ENERGIA "/tmp/pipe_energia"
 #define PIPE_ALERTAS "/tmp/pipe_alertas"
